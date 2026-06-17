@@ -56,6 +56,18 @@
                         <span><?= e($anggota['identitas_no'] ?: '-') ?></span>
                     </div>
                     <div class="col-md-6">
+                        <label class="text-muted small d-block">No. Identitas (NIY)</label>
+                        <span><?= e($anggota['niy'] ?: '-') ?></span>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="text-muted small d-block">No. Identitas (NITK)</label>
+                        <span><?= e($anggota['nitk'] ?: '-') ?></span>
+                    </div>
+                    <div class="col-md-6">
+                        <label class="text-muted small d-block">No. Identitas (NIDN)</label>
+                        <span><?= e($anggota['nidn'] ?: '-') ?></span>
+                    </div>
+                    <div class="col-md-6">
                         <label class="text-muted small d-block">No. HP / WhatsApp</label>
                         <span><?= e($anggota['no_hp'] ?: '-') ?></span>
                     </div>

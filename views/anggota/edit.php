@@ -36,7 +36,7 @@
                             <input type="text" name="nama" class="form-control" value="<?= e($anggota['nama']) ?>" required>
                         </div>
 
-                        <div class="col-md-6">
+                        <div class="col-md-7">
                             <label class="form-label">Tipe Anggota</label>
                             <select name="tipe" class="form-select" required>
                                 <option value="DOSEN TETAP" <?= $anggota['tipe'] == 'DOSEN TETAP' ? 'selected' : '' ?>>DOSEN TETAP</option>
@@ -48,7 +48,17 @@
                             </select>
                         </div>
 
-                        <div class="col-md-6">
+                        <div class="col-md-7">
+                            <label class="form-label">No. HP / WhatsApp</label>
+                            <input type="text" name="no_hp" class="form-control" value="<?= e($anggota['no_hp']) ?>">
+                        </div>
+
+                        <div class="col-md-7">
+                            <label class="form-label">Prodi / Unit</label>
+                            <input type="text" name="prodi_unit" class="form-control" value="<?= e($anggota['prodi_unit']) ?>">
+                        </div>
+
+                        <div class="col-md-7">
                             <label class="form-label">Status</label>
                             <select name="status" class="form-select" required>
                                 <option value="AKTIF" <?= $anggota['status'] == 'AKTIF' ? 'selected' : '' ?>>AKTIF</option>
@@ -58,18 +68,20 @@
                         </div>
 
                         <div class="col-md-6">
-                            <label class="form-label">No. Identitas (KTP/NIM/NIP)</label>
-                            <input type="text" name="identitas_no" class="form-control" value="<?= e($anggota['identitas_no']) ?>">
+                            <label class="form-label">No. Identitas (KTP)</label>
+                            <input type="text" name="identitas_no" class="form-control" value="<?= e($anggota['identitas_no'] ?? '') ?>">
                         </div>
-
                         <div class="col-md-6">
-                            <label class="form-label">No. HP / WhatsApp</label>
-                            <input type="text" name="no_hp" class="form-control" value="<?= e($anggota['no_hp']) ?>">
+                            <label class="form-label">No. Identitas (NIY)</label>
+                            <input type="text" name="niy" class="form-control" value="<?= e($anggota['niy'] ?? '') ?>">
                         </div>
-
                         <div class="col-md-6">
-                            <label class="form-label">Prodi / Unit</label>
-                            <input type="text" name="prodi_unit" class="form-control" value="<?= e($anggota['prodi_unit']) ?>">
+                            <label class="form-label">No. Identitas (NITK)</label>
+                            <input type="text" name="nitk" class="form-control" value="<?= e($anggota['nitk'] ?? '') ?>">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">No. Identitas (NIDN)</label>
+                            <input type="text" name="nidn" class="form-control" value="<?= e($anggota['nidn'] ?? '') ?>">
                         </div>
 
                         <div class="col-12">
