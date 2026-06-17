@@ -39,7 +39,7 @@
                                 required>
                         </div>
 
-                        <div class="col-md-6">
+                        <div class="col-md-7">
                             <label class="form-label">Tipe Anggota</label>
                             <select name="tipe" class="form-select" required>
                                 <option value="DOSEN TETAP">DOSEN TETAP</option>
@@ -51,20 +51,34 @@
                             </select>
                         </div>
 
-                        <div class="col-md-6">
-                            <label class="form-label">No. Identitas (KTP/NIM/NIP)</label>
-                            <input type="text" name="identitas_no" class="form-control">
-                        </div>
-
-                        <div class="col-md-6">
+                        <div class="col-md-7">
                             <label class="form-label">No. HP / WhatsApp</label>
                             <input type="text" name="no_hp" class="form-control" placeholder="08xxxxxxxxxx">
                         </div>
 
-                        <div class="col-md-6">
+                        <div class="col-md-7">
                             <label class="form-label">Prodi / Unit</label>
                             <input type="text" name="prodi_unit" class="form-control">
                         </div>
+
+                        <div class="col-md-6">
+                            <label class="form-label">No. Identitas (KTP)</label>
+                            <input type="text" name="identitas_no" class="form-control">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">No. Identitas (NIY)</label>
+                            <input type="text" name="niy" class="form-control">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">No. Identitas (NITK)</label>
+                            <input type="text" name="nitk" class="form-control">
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">No. Identitas (NIDN)</label>
+                            <input type="text" name="nidn" class="form-control">
+                        </div>
+
+
 
                         <div class="col-12">
                             <label class="form-label">Alamat Lengkap</label>

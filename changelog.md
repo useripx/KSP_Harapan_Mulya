@@ -4,6 +4,23 @@ Seluruh riwayat perubahan sistem Koperasi Harapan Mulya dicatat secara mendetail
 
 ---
 
+## [Update v26] - 2026-06-17
+### **Migrasi Data & Standardisasi Profil Anggota**
+
+#### **1. Migrasi Data Anggota**
+- **Wipe Out & Import Data**: Menghapus seluruh data anggota (dummy) dan memigrasikan 340 data anggota dari file dataset langsung ke dalam database `anggota` dan `users`.
+- **Standarisasi Akun**: Mengenerate otomatis akun `users` untuk tiap anggota dengan sinkronisasi password default menggunakan *ID Anggota*.
+- **Pembersihan Log**: Menghapus dan me-reset catatan aktivitas (audit logs) untuk menjaga kebersihan data.
+
+#### **2. Penambahan Field Identitas**
+- **Update Database**: Menambahkan struktur baru (`niy`, `nitk`, `nidn`) pada tabel `anggota`.
+- **Update UI Profil**: Menambahkan field identitas tersebut pada halaman pendaftaran (Create), halaman Detail (Admin), dan menu Profil (Anggota).
+- **Update Tipe Anggota**: Membuka fleksibilitas ENUM untuk mengizinkan tipe `-` dan mereset seluruh anggota menjadi tipe `-` untuk diset secara manual.
+
+#### **3. Pembersihan Project (Cleanup)**
+- Menghapus folder `request/` yang berisi riwayat walkthrough dan dataset lama (mengurangi bengkak ukuran project).
+- Menghapus sisa-sisa file log (`ai_debug.log`) dan backup SQL sementara.
+
 ## [Update v25] - 2026-05-20
 ### **Bypass Kuota Google Drive via Google Apps Script Proxy & Auto-PDF**
 

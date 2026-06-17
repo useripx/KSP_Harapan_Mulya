@@ -58,6 +58,23 @@ $isAnggota = ($user['role'] === ROLE_ANGGOTA && $anggota);
                         </div>
 
                         <div class="col-md-6">
+                            <label class="text-muted small fw-bold text-uppercase mb-1">No. Identitas (KTP)</label>
+                            <p class="fw-semibold mb-0"><?= e($anggota['identitas_no'] ?: '-') ?></p>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="text-muted small fw-bold text-uppercase mb-1">No. Identitas (NIY)</label>
+                            <p class="fw-semibold mb-0"><?= e($anggota['niy'] ?: '-') ?></p>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="text-muted small fw-bold text-uppercase mb-1">No. Identitas (NITK)</label>
+                            <p class="fw-semibold mb-0"><?= e($anggota['nitk'] ?: '-') ?></p>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="text-muted small fw-bold text-uppercase mb-1">No. Identitas (NIDN)</label>
+                            <p class="fw-semibold mb-0"><?= e($anggota['nidn'] ?: '-') ?></p>
+                        </div>
+
+                        <div class="col-md-7">
                             <label class="text-muted small fw-bold text-uppercase mb-1">No. HP / WhatsApp</label>
                             <p class="fw-semibold mb-0"><?= e($anggota['no_hp'] ?: '-') ?></p>
                         </div>

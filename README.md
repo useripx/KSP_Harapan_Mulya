@@ -120,6 +120,6 @@ Gunakan kredensial berikut untuk menguji *Role* yang berbeda dalam sistem:
 
 ## 📋 Changelog (Riwayat Pembaruan)
 
-Aplikasi ini terus berkembang pesat. Untuk melihat daftar lengkap pembaruan sistem mulai dari versi awal hingga **v24**, silakan baca [CHANGELOG.md](changelog.md).
+Aplikasi ini terus berkembang pesat. Untuk melihat daftar lengkap pembaruan sistem mulai dari versi awal hingga **v26**, silakan baca [CHANGELOG.md](changelog.md).
 
 ---
