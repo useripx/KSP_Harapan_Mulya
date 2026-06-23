@@ -1,13 +1,13 @@
 <div align="center">
   <img src="https://img.shields.io/badge/Koperasi-Harapan%20Mulya-2b5a9b?style=for-the-badge&logo=home-assistant" alt="Koperasi Logo" width="200">
 
-  <h1>KSP Harapan Mulya</h1>
-  
-  <p>
+<h1>Koperasi Harapan Mulya</h1>
+
+<p>
     <strong>Aplikasi Manajemen Koperasi Modern, Analitik Lanjutan, dan Keamanan Tingkat Tinggi.</strong>
   </p>
 
-  <p>
+<p>
     <img src="https://img.shields.io/badge/PLATFORM-WEB-green?style=for-the-badge" alt="Platform">
     <img src="https://img.shields.io/badge/PHP-8.x-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
     <img src="https://img.shields.io/badge/BOOTSTRAP-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap">
@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/LICENSE-MIT-yellow?style=for-the-badge" alt="License">
   </p>
 
-  <p>
+<p>
     <img src="https://img.shields.io/github/stars/useripx/KSP_Harapan_Mulya?style=flat-square" alt="Stars">
     <img src="https://img.shields.io/github/forks/useripx/KSP_Harapan_Mulya?style=flat-square" alt="Forks">
     <img src="https://img.shields.io/github/issues/useripx/KSP_Harapan_Mulya?style=flat-square" alt="Issues">
@@ -63,14 +63,14 @@ Sistem Koperasi Harapan Mulya adalah platform digital berbasis web yang dirancan
 
 ## 🛠️ Arsitektur & Teknologi
 
-| Komponen                      | Teknologi yang Digunakan           |
-| :---------------------------- | :--------------------------------- |
-| **Bahasa Pemrograman**  | PHP Native 8.x (OOP)               |
-| **Arsitektur**          | Model-View-Controller (MVC) Custom |
-| **Database**            | MySQL / MariaDB                    |
-| **Frontend Framework**  | Bootstrap 5.3.8                    |
-| **Iconography**         | Bootstrap Icons (Bi-icons)         |
-| **Modul Interaktif**    | Vanilla JavaScript, SweetAlert2    |
+| Komponen                      | Teknologi yang Digunakan                          |
+| :---------------------------- | :------------------------------------------------ |
+| **Bahasa Pemrograman**  | PHP Native 8.x (OOP)                              |
+| **Arsitektur**          | Model-View-Controller (MVC) Custom                |
+| **Database**            | MySQL / MariaDB                                   |
+| **Frontend Framework**  | Bootstrap 5.3.8                                   |
+| **Iconography**         | Bootstrap Icons (Bi-icons)                        |
+| **Modul Interaktif**    | Vanilla JavaScript, SweetAlert2                   |
 | **Integrasi Eksternal** | Google Drive via Google Apps Script Web App Proxy |
 
 ---
